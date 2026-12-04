@@ -1,1 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unmasked &amp; Understood | Depression, ADHD &amp; Autism Lived Experience</title>
+  <meta name="description" content="A calm, low-sensory-strain space exploring lifelong depression, dual-presentation ADHD and autism (AuDHD), curated UK & international resources, and practical neurodivergent recovery tools." />
+  <meta name="keywords" content="AuDHD, late diagnosed autism, combined presentation ADHD, chronic depression, autistic burnout, neurodivergent mental health" />
+  <meta property="og:title" content="Unmasked & Understood — Living with Depression, ADHD & Autism" />
+  <meta property="og:description" content="Understanding lifelong depression through the lens of dual-presentation ADHD and autism." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Unmasked & Understood",
+    "description": "Lived-experience resource hub on depression, combined-presentation ADHD, and autism."
+  }
+  </script>
+  <style>
+    :root {
+      --bg-primary: #FAF8F5;
+      --bg-card: #FFFFFF;
+      --bg-tint: #F1EFEA;
+      --text-primary: #262A29;
+      --text-secondary: #525957;
+      --accent-sage: #3D6B5E;
+      --accent-sage-light: #E8F0ED;
+      --accent-amber: #9C5A34;
+      --accent-amber-light: #F9EFE8;
+      --accent-slate: #435A70;
+      --accent-slate-light: #EBF0F5;
+      --border-soft: #E2DDD5;
+      --radius: 14px;
+      --line-height: 1.72;
+      --letter-spacing: 0em;
+    }
 
+    body.comfort-reading {
+      --line-height: 2.05;
+      --letter-spacing: 0.025em;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: var(--line-height);
+      letter-spacing: var(--letter-spacing);
+      transition: line-height 0.2s ease, letter-spacing 0.2s ease;
+    }
+
+    a { color: var(--accent-sage); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { opacity: 0.82; }
+
+    /* Top Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 248, 245, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-soft);
+      padding: 0.85rem 1.25rem;
+    }
+
+    .nav-wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--text-primary);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      font-size: 0.92rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    nav a:hover { color: var(--accent-sage); }
+
+    .controls {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .btn-sm {
+      border: 1px solid var(--border-soft);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      padding: 0.38rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      cursor: pointer;
+      font-weight: 500;
+    }
+
+    .btn-exit {
+      background: #F7E8E8;
+      border-color: #E3C2C2;
+      color: #7D2E2E;
+    }
+
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.25rem 1.25rem 4rem;
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 2.25rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-sage-light);
+      color: var(--accent-sage);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.9rem;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 3.5vw, 2.4rem);
+      line-height: 1.25;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      max-width: 72ch;
+    }
+
+    section { margin-bottom: 3rem; }
+
+    h2 {
+      font-size: 1.55rem;
+      margin-bottom: 0.65rem;
+      color: var(--text-primary);
+    }
+
+    .section-intro {
+      color: var(--text-secondary);
+      margin-bottom: 1.4rem;
+      max-width: 74ch;
+    }
+
+    /* Story Box */
+    .story-card {
+      background: var(--bg-card);
+      border-left: 4px solid var(--accent-sage);
+      border-top: 1px solid var(--border-soft);
+      border-right: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 1.85rem;
+    }
+
+    .story-card p { margin-bottom: 1rem; }
+    .story-card p:last-of-type { margin-bottom: 0; }
+
+    /* 3-Column Condition Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .card p {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .tag-dep { color: var(--accent-slate); }
+    .tag-adhd { color: var(--accent-amber); }
+    .tag-aut { color: var(--accent-sage); }
+
+    .resource-list {
+      list-style: none;
+      border-top: 1px solid var(--border-soft);
+      padding-top: 0.9rem;
+      font-size: 0.9rem;
+    }
+
+    .resource-list li { margin-bottom: 0.45rem; }
+
+    /* Intersection Interactive Explorer */
+    .explorer-box {
+      background: var(--bg-tint);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 1.65rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin: 1rem 0 1.25rem;
+    }
+
+    .pill {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      cursor: pointer;
+      color: var(--text-primary);
+    }
+
+    .pill.active {
+      background: var(--accent-sage);
+      color: #FFFFFF;
+      border-color: var(--accent-sage);
+    }
+
+    .explorer-output {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      padding: 1.2rem;
+    }
+
+    /* Monetization / Digital Guides Section */
+    .store-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 1.45rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .price-pill {
+      display: inline-block;
+      background: var(--accent-amber-light);
+      color: var(--accent-amber);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.7rem;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      text-align: center;
+      background: var(--accent-sage);
+      color: #FFFFFF !important;
+      text-decoration: none;
+      padding: 0.65rem 1.1rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin-top: 1rem;
+    }
+
+    .support-banner {
+      margin-top: 1.5rem;
+      background: var(--accent-sage-light);
+      border: 1px solid #C8DDD6;
+      border-radius: var(--radius);
+      padding: 1.35rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    /* Agent-Updated Journal Feed */
+    .journal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .journal-entry {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 1.4rem;
+    }
+
+    .journal-meta {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.45rem;
+    }
+
+    /* Crisis Footer */
+    footer {
+      background: #232827;
+      color: #EAE7E1;
+      padding: 2.5rem 1.25rem;
+      margin-top: 3rem;
+    }
+
+    .footer-inner {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    footer h3 { color: #FFFFFF; margin-bottom: 0.65rem; }
+    footer p { color: #C7C3BA; font-size: 0.92rem; margin-bottom: 1rem; }
+    footer a { color: #9ED2C2; }
+
+    .helpline-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+
+    .helpline-box {
+      background: rgba(255,255,255,0.06);
+      padding: 1rem;
+      border-radius: 10px;
+      font-size: 0.9rem;
+    }
+
+    .disclosure {
+      border-top: 1px solid rgba(255,255,255,0.14);
+      padding-top: 1rem;
+      font-size: 0.82rem;
+      color: #A6A29A;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#" class="brand">Unmasked &amp; Understood</a>
+      <nav>
+        <a href="#my-story">My Journey</a>
+        <a href="#conditions">Core Guides</a>
+        <a href="#intersection">How AuDHD Affects Depression</a>
+        <a href="#journal">Latest Insights</a>
+        <a href="#toolkit">Practical Guides</a>
+      </nav>
+      <div class="controls">
+        <button class="btn-sm" id="spacingToggle" type="button">Extra Spacing</button>
+        <button class="btn-sm btn-exit" id="quickExit" type="button">Quick Exit</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <div class="hero">
+      <span class="badge">Lived Experience &bull; Neurodivergent Mental Health</span>
+      <h1>When Lifelong Depression Turns Out to Be Unrecognized AuDHD</h1>
+      <p>A calm, low-sensory-strain resource exploring depression, combined-presentation ADHD, and autism—how they overlap, why standard advice often misses the mark, and what changes when you finally get the right map of your own brain.</p>
+    </div>
+
+    <!-- Personal Story -->
+    <section id="my-story">
+      <h2>My Journey: Lifelong Depression &amp; Late AuDHD Clarity</h2>
+      <p class="section-intro">Why getting diagnosed with dual-presentation ADHD and autism changed how I understand my past, my exhaustion, and my behaviours.</p>
+      <div class="story-card" id="storyContent">
+        <p>For as long as I can remember, depression was the background weather of my life. Even during periods when things looked fine from the outside, I carried a persistent heaviness, sudden waves of total shutdown, and a quiet frustration that I seemed to burn through my energy twice as fast as everyone else just trying to keep up with ordinary daily demands.</p>
+        <p>Like many people who go undiagnosed into adulthood, I spent years treating the depression in isolation—blaming myself when rigid routines collapsed, when noisy environments left me unable to speak, or when my brain swung between intense hyperfocus and complete paralysis.</p>
+        <p>Receiving a diagnosis of <strong>dual-presentation (combined) ADHD and autism</strong> was not a magic fix, but it was the missing key. Behaviours I had judged as personal failures—masking in social spaces until I crashed, needing predictability while simultaneously craving novelty, feeling overwhelmed by sensory input or abrupt changes—suddenly made complete neurological sense. Understanding my AuDHD wiring has allowed me to stop fighting my own brain and start building accommodations that actually prevent burnout before it spirals into deep depression.</p>
+      </div>
+    </section>
+
+    <!-- Core Subjects & Resources -->
+    <section id="conditions">
+      <h2>Understanding Each Piece</h2>
+      <p class="section-intro">Clear definitions and vetted support organizations for depression, ADHD, and autism.</p>
+      <div class="grid-3">
+        <!-- Depression -->
+        <article class="card">
+          <div>
+            <h3 class="tag-dep">Depression</h3>
+            <p>More than passing sadness, clinical and persistent depression affects mood, sleep, energy, concentration, and self-worth. In neurodivergent adults, it is frequently compounded by years of unmet sensory and cognitive needs.</p>
+          </div>
+          <ul class="resource-list">
+            <li><strong>UK:</strong> <a href="https://www.mind.org.uk/information-support/types-of-mental-health-problems/depression/" target="_blank" rel="noopener">Mind — Depression Guide</a></li>
+            <li><strong>UK:</strong> <a href="https://www.nhs.uk/mental-health/conditions/depression-in-adults/" target="_blank" rel="noopener">NHS — Clinical Depression</a></li>
+            <li><strong>UK:</strong> <a href="https://www.mentalhealth.org.uk/explore-mental-health/a-z-topics/depression" target="_blank" rel="noopener">Mental Health Foundation</a></li>
+            <li><strong>US/Intl:</strong> <a href="https://www.nimh.nih.gov/health/topics/depression" target="_blank" rel="noopener">NIMH — Depression Overview</a></li>
+          </ul>
+        </article>
+
+        <!-- ADHD -->
+        <article class="card">
+          <div>
+            <h3 class="tag-adhd">ADHD (Combined Presentation)</h3>
+            <p>Dual-presentation ADHD combines inattentive traits (working-memory friction, time blindness, task initiation blocks) with hyperactive-impulsive traits (internal restlessness, racing thoughts, emotional intensity) driven by dopamine regulation differences.</p>
+          </div>
+          <ul class="resource-list">
+            <li><strong>UK:</strong> <a href="https://adhduk.co.uk/" target="_blank" rel="noopener">ADHD UK — Support &amp; Right to Choose</a></li>
+            <li><strong>US/Intl:</strong> <a href="https://chadd.org/" target="_blank" rel="noopener">CHADD — National Resource Center</a></li>
+            <li><strong>Guides:</strong> <a href="https://www.additudemag.com/" target="_blank" rel="noopener">ADDitude — Practical Strategies</a></li>
+            <li><strong>UK:</strong> <a href="https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/" target="_blank" rel="noopener">NHS — Adult ADHD</a></li>
+          </ul>
+        </article>
+
+        <!-- Autism -->
+        <article class="card">
+          <div>
+            <h3 class="tag-aut">Autism</h3>
+            <p>Autism shapes how a person processes sensory information, social communication, patterns, and change. Constant social camouflaging ("masking") and sensory overload are major, often overlooked drivers of exhaustion.</p>
+          </div>
+          <ul class="resource-list">
+            <li><strong>UK:</strong> <a href="https://www.autism.org.uk/" target="_blank" rel="noopener">National Autistic Society (NAS)</a></li>
+            <li><strong>Advocacy:</strong> <a href="https://autisticadvocacy.org/" target="_blank" rel="noopener">Autistic Self Advocacy Network</a></li>
+            <li><strong>Self-Discovery:</strong> <a href="https://embrace-autism.com/" target="_blank" rel="noopener">Embrace Autism — Research &amp; Tools</a></li>
+            <li><strong>UK:</strong> <a href="https://www.nhs.uk/conditions/autism/" target="_blank" rel="noopener">NHS — Autism Support</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Intersection -->
+    <section id="intersection">
+      <h2>How ADHD &amp; Autism Directly Affect Depression</h2>
+      <p class="section-intro">When autism and ADHD co-occur (often called AuDHD), internal contradictions can silently fuel chronic low mood. Select a common experience below to see what is happening beneath the surface.</p>
+
+      <div class="explorer-box">
+        <strong>Interactive Root-Cause Explorer:</strong>
+        <div class="pill-row" id="pillRow">
+          <button class="pill active" type="button" data-key="burnout">Total Exhaustion &amp; Shutdown</button>
+          <button class="pill" type="button" data-key="tugofwar">Routine vs. Novelty Tug-of-War</button>
+          <button class="pill" type="button" data-key="masking">Social Masking &amp; Isolation</button>
+          <button class="pill" type="button" data-key="rsd">Rejection Sensitivity &amp; Shame</button>
+          <button class="pill" type="button" data-key="alexithymia">Alexithymia &amp; Sensory Overload</button>
+        </div>
+        <div class="explorer-output" id="explorerOutput">
+          <p><strong>What it looks like on the surface:</strong> Severe depressive apathy, inability to get out of bed, loss of speech or basic self-care.</p>
+          <p style="margin-top:0.5rem;"><strong>The AuDHD driver:</strong> <em>Autistic burnout</em> layered onto <em>ADHD dopamine depletion</em>. Unlike typical depression where activating exercise helps, sensory and cognitive overload requires radical rest and reduced demands first.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Agent-Updated Journal Feed -->
+    <section id="journal">
+      <h2>Latest Insights &amp; Community Notes</h2>
+      <p class="section-intro">Ongoing reflections and practical breakdowns added regularly by our editorial team.</p>
+      <div class="journal-grid" id="agent-articles">
+        <article class="journal-entry">
+          <div class="journal-meta">Foundational Guide &bull; Lived Experience</div>
+          <h3>Why "Just Build a Routine" Backfires for AuDHD Brains</h3>
+          <p style="color:var(--text-secondary); font-size:0.94rem; margin-top:0.4rem;">The autistic side craves predictable anchors to feel safe, while the ADHD side rebels against rigid repetition. Flexible "menu-based" rhythms bridge both needs without triggering shame spirals.</p>
+        </article>
+        <article class="journal-entry">
+          <div class="journal-meta">Burnout Recovery &bull; Self-Understanding</div>
+          <h3>Telling the Difference Between Depressive Low Mood and Sensory Crash</h3>
+          <p style="color:var(--text-secondary); font-size:0.94rem; margin-top:0.4rem;">When fluorescent lights, background noise, and social masking stack up all day, the resulting evening shutdown looks identical to depression—until you lower the sensory load.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Ethical Monetization & Digital Toolkit -->
+    <section id="toolkit">
+      <h2>Practical Neurodivergent Toolkits &amp; Support</h2>
+      <p class="section-intro">Low-friction digital templates designed specifically for AuDHD energy management, sensory tracking, and burnout recovery.</p>
+      <div class="store-grid">
+        <div class="product-card">
+          <div>
+            <span class="price-pill">Digital Workbook &bull; £7</span>
+            <h3>The AuDHD Burnout &amp; Energy Audit</h3>
+            <p style="color:var(--text-secondary); font-size:0.93rem; margin-top:0.4rem;">A low-clutter printable &amp; Notion tracker to separate sensory overload, ADHD paralysis, and depressive dips—so you pick the right recovery step.</p>
+          </div>
+          <a href="#YOUR-GUMROAD-OR-LEMONSQUEEZY-LINK-1" class="btn-primary">Get the Workbook</a>
+        </div>
+
+        <div class="product-card">
+          <div>
+            <span class="price-pill">Flexible Planner &bull; £9</span>
+            <h3>Dopamine-Friendly "Menu" Day Planner</h3>
+            <p style="color:var(--text-secondary); font-size:0.93rem; margin-top:0.4rem;">Built for dual-presentation ADHD and autism: replaces rigid hour-by-hour schedules with high, medium, and low-spoon task menus.</p>
+          </div>
+          <a href="#YOUR-GUMROAD-OR-LEMONSQUEEZY-LINK-2" class="btn-primary">Get the Planner</a>
+        </div>
+
+        <div class="product-card">
+          <div>
+            <span class="price-pill">Free Starter PDF</span>
+            <h3>Post-Diagnosis Doctor &amp; Workplace Scripts</h3>
+            <p style="color:var(--text-secondary); font-size:0.93rem; margin-top:0.4rem;">Plain-English templates to explain sensory needs, executive dysfunction, and reasonable adjustments without over-explaining.</p>
+          </div>
+          <a href="#YOUR-GUMROAD-OR-NEWSLETTER-LINK" class="btn-primary">Download Free Guide</a>
+        </div>
+      </div>
+
+      <div class="support-banner">
+        <div>
+          <strong>Keep This Resource Ad-Free &amp; Accessible</strong>
+          <p style="font-size:0.9rem; color:var(--text-secondary);">If these guides helped you feel seen, you can support ongoing articles and free downloads with a virtual coffee.</p>
+        </div>
+        <a href="#YOUR-KOFI-LINK" class="btn-primary" style="margin-top:0;">Support on Ko-fi</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <h3>Immediate Support &amp; Crisis Helplines</h3>
+      <p>If you are in crisis or feeling overwhelmed right now, free and confidential help is available 24/7.</p>
+      <div class="helpline-grid">
+        <div class="helpline-box">
+          <strong>UK — Samaritans</strong><br />
+          Call <a href="tel:116123">116 123</a> (Free, 24/7)<br />
+          Email: jo@samaritans.org
+        </div>
+        <div class="helpline-box">
+          <strong>UK — Shout Crisis Text</strong><br />
+          Text <strong>SHOUT</strong> to <strong>85258</strong> (Free, 24/7)<br />
+          Urgent NHS help: Call <a href="tel:111">111</a>
+        </div>
+        <div class="helpline-box">
+          <strong>US &amp; Canada — 988 Lifeline</strong><br />
+          Call or text <a href="tel:988">988</a> (Free, 24/7)<br />
+          International: <a href="https://findahelpline.com/" target="_blank" rel="noopener">findahelpline.com</a>
+        </div>
+      </div>
+      <p class="disclosure">
+        <strong>Medical &amp; Affiliate Disclosure:</strong> This website shares personal lived experience and educational resources; it is not medical advice. Always consult a qualified healthcare professional regarding diagnosis or treatment. Some resource or toolkit links may support the running costs of this site at no extra cost to you.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // Extra spacing toggle for easier neurodivergent reading
+    const spacingBtn = document.getElementById('spacingToggle');
+    spacingBtn.addEventListener('click', () => {
+      document.body.classList.toggle('comfort-reading');
+      spacingBtn.textContent = document.body.classList.contains('comfort-reading')
+        ? 'Standard Spacing'
+        : 'Extra Spacing';
+    });
+
+    // Quick exit button
+    document.getElementById('quickExit').addEventListener('click', () => {
+      window.location.replace('https://www.bbc.co.uk/weather');
+    });
+
+    // Interactive AuDHD root-cause explorer
+    const insights = {
+      burnout: {
+        surface: 'Severe depressive apathy, inability to get out of bed, loss of speech or basic self-care.',
+        driver: 'Autistic burnout layered onto ADHD dopamine depletion. Unlike typical depression where vigorous activity helps, sensory and cognitive overload requires radical rest and reduced demands first.'
+      },
+      tugofwar: {
+        surface: 'Chronic self-sabotage, starting projects and abandoning them, feeling perpetually unsettled.',
+        driver: 'Autism needs predictable routines for nervous-system safety, while combined-presentation ADHD craves novelty and stimulation. Rigid routines feel suffocating, yet chaos triggers anxiety.'
+      },
+      masking: {
+        surface: 'Social withdrawal, feeling disconnected even around friends, deep exhaustion after socializing.',
+        driver: 'Suppressing autistic traits while simultaneously trying to rein in ADHD impulsivity takes immense executive energy, leaving nothing left for emotional regulation.'
+      },
+      rsd: {
+        surface: 'Intense shame spirals, rumination over small mistakes, assuming others are angry or disappointed.',
+        driver: 'Rejection Sensitive Dysphoria (common in ADHD) combined with autistic pattern-hypervigilance from years of misread social cues.'
+      },
+      alexithymia: {
+        surface: 'Sudden emotional crashes that seem to come out of nowhere without an obvious trigger.',
+        driver: 'Alexithymia (difficulty identifying internal bodily and emotional states) means stress, hunger, or sensory pain build unnoticed until the nervous system hits a wall.'
+      }
+    };
+
+    const output = document.getElementById('explorerOutput');
+    document.querySelectorAll('.pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const item = insights[btn.dataset.key];
+        output.innerHTML = `
+          <p><strong>What it looks like on the surface:</strong> ${item.surface}</p>
+          <p style="margin-top:0.5rem;"><strong>The AuDHD driver:</strong> ${item.driver}</p>
+        `;
+      });
+    });
+  </script>
+</body>
+</html>
