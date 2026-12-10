@@ -196,3 +196,72 @@ To align our transparent monetization with the latest article's focus on executi
 - **Format:** A low-cost, sensory-friendly digital PDF guide + Notion template bundle.
 - **Core Value Proposition:** Replaces traditional toxic-productivity planners with low-demand task-routing, sensory audit checklists, and shame-free energy tracking.
 - **Monetization Principle:** Transparent, accessible pricing with no countdown timers or false scarcity. Naturally complements existing Ko-fi toolkit offerings while addressing the immediate pain points of executive dysfunction discussed in our editorial content.
+
+---
+
+## Social & Newsletter Queue
+
+### 1. Reddit / Forum Discussion Post Draft
+* **Subreddit:** r/AuDHDWomen or r/neurodiversity (Value-first, zero hard-selling)
+* **Title:** Anyone else trapped in the 3 AM brain race loop? (ADHD racing thoughts + autistic sensory sensitivities)
+* **Body:**
+> Hey everyone, 
+> 
+> I’ve been reflecting a lot lately on how bedtime feels less like "winding down" and more like the start of a second shift for an AuDHD brain. The moment the house goes quiet, the ADHD side starts broadcasting random trivia, past cringe moments, and creative ideas, while the autistic side suddenly notices every tiny seam in the sheets, the hum of the fridge, and the exact weight of the blanket.
+> 
+> When that sleep loop breaks night after night, the daytime exhaustion crashes right into depressive low mood and brain fog. It feels like trying to run an operating system on 2% battery with half the apps frozen. 
+> 
+> I’ve had to completely let go of standard "sleep hygiene" lectures (which honestly just trigger intense demand avoidance for me). What's actually helped is dropping the "lights out" battle altogether—giving myself permission to use familiar audiobooks as a brain-anchor so the racing thoughts have something to lean against without forcing total silence.
+> 
+> How do you all handle the late-night overstimulation without adding more pressure to yourselves? Would love to hear what actually works for your nervous systems.
+
+---
+
+### 2. Pinterest / Instagram Carousel Text Outlines
+* **Format:** 5-slide carousel (Calming, accessible typography, high contrast, sensory-friendly pastel palette).
+
+#### Slide 1 (Cover)
+* **Headline:** The 3 AM Brain Race: Why Sleep is Harder for AuDHD Brains
+* **Subtext:** Untangling the loop between sensory overload, racing thoughts, and depression.
+
+#### Slide 2
+* **Headline:** The Bedtime Sensory Trap
+* **Bullet points:**
+  * External world goes quiet ➔ Internal world turns up the volume.
+  * ADHD side: Racing thoughts, idea generation, 10-year-old memories.
+  * Autistic side: Sheet textures, room temperature, distant appliance hums.
+
+#### Slide 3
+* **Headline:** The Exhaustion & Depression Loop
+* **Bullet points:**
+  * Consistent sleep disruption starves executive function.
+  * Physical fatigue deepens daytime cognitive fog and depressive low mood.
+  * A tired nervous system struggles to self-regulate.
+
+#### Slide 4
+* **Headline:** Ditching Rigid "Sleep Hygiene"
+* **Bullet points:**
+  * Standard sleep rules often trigger demand avoidance (PDA).
+  * Shift from "forcing sleep" to "lowering sensory input."
+  * Give yourself permission to rest your body without a strict lights-out battle.
+
+#### Slide 5 (Call to Care / Gentle Outro)
+* **Headline:** You're not failing at sleep.
+* **Subtext:** Your nervous system is just trying to process a loud world. Read the full reflection on Unmasked & Understood. *(Link in bio / profile)*
+
+---
+
+### 3. Short Newsletter Intro Paragraph
+* **Subject line:** The 3 AM brain race & breaking the sleep loop 🌙
+* **Body copy:**
+> Hi friend, if you're reading this while running on a handful of hours of sleep, I see you. This week on *Unmasked & Understood*, we’re unpacking the 3 AM brain race—that frustrating loop where ADHD racing thoughts and autistic sensory sensitivities collide the moment the house goes quiet. When sleep disruption meets executive exhaustion, it can easily fuel depressive low moods. But navigating this isn't about rigid rules or sleep lectures; it's about lowering nighttime pressure and finding gentle sensory anchors. Grab a warm drink, and let's unravel this together inside the latest article.
+
+---
+
+## Business & Product Next Step
+
+### Appended to `BUSINESS_ROADMAP.md`
+* **New Monetization Idea:** *Sensory-Friendly Evening Unwind Toolkit (Notion & PDF Digital Guide)*
+  * **Concept:** A low-cost, flexible digital toolkit designed specifically for AuDHD adults struggling with evening burnout and the 3 AM sleep loop. 
+  * **Value Proposition:** Rather than enforcing rigid "sleep hygiene" checklists that trigger demand avoidance (PDA), this toolkit provides customizable "low-spoon" evening routines, sensory inventory templates, and audio/auditory anchoring guides.
+  * **Ethical Integration:** Naturally connects to the themes explored in the "3 AM Brain Race" article. Seamlessly links from the `#toolkit` section using existing Ko-fi infrastructure without countdown timers, pop-ups, or artificial scarcity.
