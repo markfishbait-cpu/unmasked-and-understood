@@ -196,3 +196,58 @@ To align our transparent monetization with the latest article's focus on executi
 - **Format:** A low-cost, sensory-friendly digital PDF guide + Notion template bundle.
 - **Core Value Proposition:** Replaces traditional toxic-productivity planners with low-demand task-routing, sensory audit checklists, and shame-free energy tracking.
 - **Monetization Principle:** Transparent, accessible pricing with no countdown timers or false scarcity. Naturally complements existing Ko-fi toolkit offerings while addressing the immediate pain points of executive dysfunction discussed in our editorial content.
+
+---
+
+## Social & Newsletter Queue
+
+### 1. Reddit / Forum Discussion Post Draft
+* **Subreddit ideas:** r/AuDHD, r/autisticwithADHD, r/ADHD
+* **Title:** Why bedtime feels like a race track (AuDHD sleep disruption & next-day low mood)
+* **Body:**
+Hey everyone, 
+
+I’ve been reflecting a lot lately on why bedtime has never been a simple "lights out, time to sleep" transition for me. If you’re like me, night is often when the nervous system finally drops its daily protective guard—and that brings a very specific clash between ADHD and autistic traits.
+
+On one hand, the ADHD side kicks into high gear with a hundred racing thoughts, random memories, or sudden creative sparks right when we try to rest. On the other hand, the autistic side is suddenly hyper-aware of every sensory discomfort—a stray tag, a tiny hum from the hallway, or replaying the exhausting backlog of the day's unmasked social interactions.
+
+When that sleep fragmentation becomes chronic, it takes a massive toll on our emotional baseline, often compounding into a heavy low mood and deep exhaustion by the time tomorrow rolls around. 
+
+For anyone else navigating this: how do you manage the nighttime brain race without adding a layer of shame or strict rules that just cause more anxiety? I’ve been trying to lean into low-demand wind-down routines and meeting my nocturnal brain loops with curiosity instead of frustration, but I’d love to hear what brings your nervous system some actual peace.
+
+*(Shared from Unmasked & Understood – exploring AuDHD burnout and nervous system care without any pop-ups, tracking, or clickbait).*
+
+---
+
+### 2. Pinterest / Instagram Carousel Text Outlines
+
+#### Carousel Option A: Pinterest (Infographic Style - 4 Slides)
+* **Slide 1 (Cover):** Why Bedtime is Hard for AuDHD Brains (The 3 AM Brain Race)
+* **Slide 2:** The Internal Tug-of-War at Night
+  * *ADHD side:* Racing thoughts, random memories, and creative sparks the second the lights go out.
+  * *Autistic side:* Sensory overload (labels, sounds) + processing the backlog of unmasked social exhaustion from the day.
+* **Slide 3:** The Sleep-Depression Cycle
+  * Chronic sleep disruption depletes your nervous system's regulatory buffers. The result? Tomorrow's minor frictions feel insurmountable, deepening the fog of fatigue and low mood.
+* **Slide 4 (Call to Rest):** Shift from Shame to Self-Compassion
+  * Your nervous system might not follow standard timelines. Try low-demand wind-downs and radical grace on low-energy mornings. Read the full piece at Unmasked & Understood.
+
+#### Carousel Option B: Instagram (Educational/Relatable - 4 Slides)
+* **Slide 1:** It’s not just "insomnia." It’s the AuDHD nocturnal nervous system drop.
+* **Slide 2:** Why you can't just "turn your brain off": Your system finally feels safe enough to drop its daily protective guard, leaving you vulnerable to sensory spikes and delayed processing loops.
+* **Slide 3:** The heavy hidden cost: Sleep fragmentation burns through your emotional reserves, heavily fueling low mood, burnout, and next-day exhaustion.
+* **Slide 4:** Reminder: Drop the shame. Your sleep rhythm doesn't have to look neurotypical to be valid. Link in bio to read more on navigating AuDHD sleep disruption.
+
+---
+
+### 3. Short Newsletter Intro Paragraph
+"Hey friend, if bedtime feels less like a peaceful landing and more like a midnight marathon of racing thoughts and sensory check-ins, you're definitely not alone. This week, we're looking at the intersection of AuDHD sleep disruption and next-day low mood—why our nervous systems drop their protective guards so late, how sleep fragmentation fuels exhaustion, and how we can swap nighttime frustration for a bit of radical grace. Grab a warm drink, settle in, and let's untangle it together."
+
+---
+
+## Business & Product Next Step
+
+* **Appended to `BUSINESS_ROADMAP.md`:**
+  * **Product Concept:** *The Low-Demand Sensory & Sleep Recovery Toolkit* (Digital PDF & Printable Notion Template)
+  * **Target Pain Point:** Addressed via the latest article on AuDHD sleep disruption, chronic exhaustion, and next-day low mood. 
+  * **Product Details:** A gentle, non-linear digital workbook designed for late-diagnosed adults and AuDHDers experiencing burnout. It includes sensory audit checklists, low-energy morning scripts, midnight brain-dump frameworks (to stop racing thoughts without forcing sleep), and nervous system regulation trackers.
+  * **Monetization Alignment:** Priced accessibly (e.g., $7–$12 via Ko-fi) with a "pay what feels right" tier. Built entirely around sensory calm, featuring zero countdown timers, zero upsells, and zero intrusive tracking to protect the reader's energy.
